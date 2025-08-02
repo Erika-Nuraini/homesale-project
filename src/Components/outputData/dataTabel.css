@@ -1,0 +1,196 @@
+/* Umum */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #dff9ff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Bungkus agar posisi absolute bekerja */
+.table-wrapper {
+  position: relative;
+}
+
+/* Scroll horizontal + posisi + ukuran */
+.table-scroll {
+  width: 800px;
+  max-width: 100%;
+  margin: 40px auto;
+  overflow: auto;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tabel utama */
+.output-table {
+  width: 1184px;
+  min-width: 1000px;
+  border-collapse: collapse;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Header dan sel */
+.output-table th,
+.output-table td {
+  padding: 20px;
+  text-align: center;
+  vertical-align: middle;
+  border-right: 1px solid #e0e0e0;
+}
+
+.output-table th:last-child,
+.output-table td:last-child {
+  border-right: none;
+}
+
+.output-table thead th {
+  background-color: #e8e8e8;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Kolom Harga bisa diklik */
+.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.3s ease;
+}
+
+.sortable:hover {
+  color: #009dcb;
+}
+
+/* Tombol Action */
+.action-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Tombol umum */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  width: 110px;
+  transition: background-color 0.2s ease;
+}
+
+.btn img.icon {
+  width: 16px;
+  height: 16px;
+}
+
+.btn-detail {
+  background-color: #007F9F;
+}
+
+.btn-hapus {
+  background-color: #FF2E2E;
+}
+
+.btn-edit {
+  background-color: #007F9F;
+}
+
+.btn-detail:hover {
+  background-color: #007fb0;
+}
+
+.btn-hapus:hover {
+  background-color: #c62828;
+}
+
+.btn-edit:hover {
+  background-color: #007F9F;
+}
+
+/* ============= MODAL DAN OVERLAY ============= */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #D7F7FFBF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal {
+  background-color: white;
+  padding: 20px 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 300px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.modal h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+}
+
+.modal p {
+  margin: 0 0 20px;
+  font-size: 14px;
+  color: #000 !important;
+  font-weight: 500;
+  -webkit-text-stroke: 0 !important;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+}
+
+.btn-ya {
+  all: unset;
+  background-color: white;
+  color: #007F9F !important;
+  border: 1px solid #007F9F;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-ya:hover {
+  background-color: #007F9F;
+  color: white !important;
+}
+
+.btn-tidak {
+  all: unset;
+  background-color: white;
+  color: #007F9F !important;
+  border: 1px solid #007F9F;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-tidak:hover {
+  background-color: #007F9F;
+  color: white !important;
+}

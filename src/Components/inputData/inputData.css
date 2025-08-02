@@ -1,0 +1,259 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #D7F7FF;
+  margin: 0;
+  padding: 0;
+}
+
+.judul-form {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #D7F7FFBF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+.modal {
+  background-color: #fff;
+  padding: 24px 32px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+.overlay .modal {
+  color: #000 !important;
+  opacity: 1 !important;
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.modal-buttons {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.modal .btn.ok {
+  background-color: transparent;
+  color: #01707f;
+  border: 2px solid #01707f;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal .btn.ok:hover {
+  background-color: #015e6a;
+  color: white;
+}
+
+.modal .btn.batal:hover {
+  background-color: #01707f;
+  color: white;
+}
+
+/* Container form */
+.input-container {
+  background-color: transparent;
+}
+
+.form-container > * {
+  margin-bottom: 5px;
+}
+
+.form-box {
+  background: #fff;
+  width: 1180px;
+  /* height: 100%; */
+  padding: 25px;
+  border-radius: 8px;
+  /* box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); */
+  /* max-width: 1200px; */
+  margin: 40px auto;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  /* margin-bottom: 10px; */
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.form-box h2 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+/* Tambahkan data text */
+.form-header-box {
+  /* background-color: #f8f9fa; */
+  padding: 8px 20px;
+  border-bottom: 1px solid #eee;
+  border-radius: 8px 8px 0 0;
+}
+
+.form-header {
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.form-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.form-subtitle {
+  font-size: 14px;
+  color: #555;
+}
+
+.form-info {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.form-info h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+
+.form-info p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Label */
+label {
+  display: block;
+  font-weight: 500;
+  margin: 12px 0 4px;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Input, Select, Textarea */
+input[type="text"],
+input[type="file"],
+select,
+textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: transparent;
+  color: #333;
+  box-sizing: border-box;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:hover,
+input[type="file"]:hover,
+select:hover,
+textarea:hover,
+input[type="text"]:focus,
+input[type="file"]:focus,
+select:focus,
+textarea:focus {
+  border-color: #01707f;
+  box-shadow: 0 0 5px rgba(1, 112, 127, 0.5);
+  outline: none;
+}
+
+input[type="file"] {
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+}
+
+input::file-selector-button {
+  display: none;
+}
+
+/* Input wrapper */
+.text-input-wrapper,
+.file-input-wrapper {
+  position: relative;
+  /* margin-bottom: 16px; */
+  width: 100%;
+  display: block;
+}
+
+/* Tombol */
+.button-group {
+  display: flex;
+  justify-content: flex-start;
+  gap: 13px;
+  margin-top: 20px;
+  padding-bottom: 30px;
+  background-color: transparent;
+  width: 100%; 
+}
+
+.btn {
+  padding: 6px 16px;
+  font-size: 12px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  /* border: none; */
+  transition: all 0.2s ease-in-out;
+  width: auto;
+  min-width: unset;
+}
+
+.btn.simpan,
+.btn.lihat,
+.btn.batal,
+.btn.reset {
+  background-color: transparent;
+  color: #01707f;
+  border: 2px solid #01707f;
+}
+
+.btn.simpan:hover,
+.btn.lihat:hover,
+.btn.batal:hover,
+.btn.reset:hover {
+  background-color: #01707f;
+  color: white;
+}
+
